@@ -1,3 +1,5 @@
+Paper: Towards Scalable and Unified Example-based Explanation and Outlier Detection ([Link](https://api.nva.unit.no/publication/0198cc5fa483-1d00b58e-2b4c-4477-ae63-c0ef5fa37651))
+
 
 # Datasets and splits used for experiments for the paper 'Towards Scalable and Unified Example-based Explanation and Outlier Detection' 
 link to paper https://arxiv.org/abs/2011.05577
